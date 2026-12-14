@@ -7,6 +7,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 ## [Unreleased]
 
 ### Added
+- Apache License 2.0 (`LICENSE`).
 - `.gitignore` covering Python caches, virtual environments, `.env` files, the local ChromaDB store and model caches.
 - GitHub issue templates (bug report, feature request) and a pull request template.
 - This changelog.

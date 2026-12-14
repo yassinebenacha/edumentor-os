@@ -3,6 +3,7 @@
 > A multi-agent AI system for automated grading, personalized tutoring, and learning analytics, powered by **LangGraph**, **LangChain** and **Groq**.
 
 [![CI](https://github.com/yassinebenacha/edumentor-os/actions/workflows/ci.yml/badge.svg)](https://github.com/yassinebenacha/edumentor-os/actions/workflows/ci.yml)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 
 ---
 
@@ -194,4 +195,4 @@ Issues and pull requests are welcome. Please use the issue templates, run `make 
 
 ## 📄 License
 
-No license has been chosen yet, so all rights are reserved by the author for now. A license will be added soon.
+Licensed under the [Apache License 2.0](LICENSE).

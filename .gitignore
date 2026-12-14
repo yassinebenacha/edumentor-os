@@ -1,0 +1,32 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets: copy .env.example to .env and keep .env local
+.env
+.env.*
+!.env.example
+
+# Local data generated at runtime
+data/chroma_db/
+data/sample_copies/exam_ahmed_benali.pdf
+
+# Model caches
+.cache/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

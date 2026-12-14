@@ -1,0 +1,53 @@
+name: Bug report
+description: Something in EduMentor-OS does not work as documented
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a problem. Please never paste API keys or the contents of your `.env` file.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: The exact commands or API calls, for example `make demo` or a `curl` request to `/api/grade`.
+      placeholder: |
+        1. cp .env.example .env
+        2. make install
+        3. make api
+        4. ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or traceback
+      description: Paste the relevant output. It is formatted as code automatically.
+      render: shell
+  - type: dropdown
+    id: how
+    attributes:
+      label: How are you running it?
+      options:
+        - Local Python (make / make.ps1)
+        - Docker Compose
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version and OS
+      placeholder: Python 3.11, Ubuntu 24.04
+  - type: input
+    id: commit
+    attributes:
+      label: Commit or version
+      description: Output of `git rev-parse --short HEAD`, or the version shown by `/api/health`.

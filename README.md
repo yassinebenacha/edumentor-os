@@ -78,6 +78,8 @@ edumentor-os/
 
 You need a free [Groq API key](https://console.groq.com/keys) for anything that calls the LLM (grading, tutoring, analysis, the demo). Embeddings run locally, so no other key is required.
 
+> **Not yet re-tested:** the commands below were written from the Makefile, Dockerfile and `docker-compose.yml` but have not been run end to end since this README was rewritten. If a step fails, please open an issue.
+
 ### Option A: Docker Compose
 
 ```bash
@@ -107,7 +109,7 @@ source .venv/bin/activate     # Windows: .venv\Scripts\activate
 cp .env.example .env          # then put your GROQ_API_KEY in .env
 
 make install                  # pip install -r requirements.txt
-make test-unit                # unit tests, no API key needed
+make test-unit                # unit tests; LLM calls are mocked (CI uses a dummy key)
 make ingest                   # load data/ into the local ChromaDB store
 make api                      # FastAPI on http://localhost:8000 with hot reload
 ```
